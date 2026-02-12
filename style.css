@@ -1,0 +1,25 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.grid_1-1 {
+display:grid;
+grid-template-columns: 1fr;
+}
+
+@media  (min-width: 768px) {
+    .grid_1-1{
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    }
+}
